@@ -115,7 +115,7 @@ export default function FirstList() {
         //         cacheBlur: item.cacheBlur
         //     }
         // });
-        navigation.navigate('screens/HomeScreen', {
+        navigation.navigate('Screen2', {
             messageId: item.messageId,
             messageTitle: item.messageTitle,
             messageAuthor: item.messageAuthor,
